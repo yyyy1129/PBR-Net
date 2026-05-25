@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use PBR-Net, please cite the paper."
+title: "PBR-Net: Prototype-Based Material Evidence Bridging Network for Hyperspectral Street-Scene Semantic Segmentation"
+authors:
+  - family-names: "Yuan"
+    given-names: "Fuqiang"
+  - family-names: "Zhang"
+    given-names: "Hongkun"
+  - family-names: "Li"
+    given-names: "Wenjun"
+  - family-names: "Wang"
+    given-names: "Shuaijun"
+  - family-names: "Wu"
+    given-names: "Beiqi"
+  - family-names: "Liu"
+    given-names: "Yihao"
+year: 2026
+license: MIT
+repository-code: "https://github.com/yyyy1129/PBR-Net"

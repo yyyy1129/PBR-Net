@@ -1,0 +1,5 @@
+inherits: ../pbrnet_hyko2.yaml
+experiment:
+  name: pbrnet_no_sgm
+model:
+  decoder_guidance: none

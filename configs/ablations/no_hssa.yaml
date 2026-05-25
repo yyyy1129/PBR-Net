@@ -1,0 +1,5 @@
+inherits: ../pbrnet_hyko2.yaml
+experiment:
+  name: pbrnet_no_hssa
+model:
+  hssa_stages: []

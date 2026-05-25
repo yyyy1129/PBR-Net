@@ -1,0 +1,6 @@
+inherits: ../pbrnet_hyko2.yaml
+experiment:
+  name: pbrnet_no_pbrb_guidance
+model:
+  bridge_stages: []
+  decoder_guidance: none

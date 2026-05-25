@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pbrnet"
+version = "0.1.0"
+description = "Prototype-Based Material Evidence Bridging Network for hyperspectral semantic segmentation"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+  {name = "Fuqiang Yuan"},
+  {name = "Hongkun Zhang"},
+  {name = "Wenjun Li"},
+  {name = "Shuaijun Wang"},
+  {name = "Beiqi Wu"},
+  {name = "Yihao Liu"}
+]
+dependencies = [
+  "torch>=2.0",
+  "torchvision>=0.15",
+  "numpy>=1.23",
+  "pyyaml>=6.0",
+  "tqdm>=4.64",
+  "opencv-python>=4.7",
+  "Pillow>=9.0",
+  "matplotlib>=3.7"
+]
+
+[tool.setuptools.packages.find]
+include = ["pbrnet*"]

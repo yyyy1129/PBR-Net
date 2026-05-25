@@ -1,0 +1,24 @@
+experiment:
+  name: pbrnet_hyko2_vis
+  dataset: HyKo2-VIS
+
+model:
+  name: PBR-Net
+  backbone: hierarchical_encoder_b2
+  stage_channels: [64, 128, 320, 512]
+  embed_dim: 256
+  hssa_stages: [0, 1]
+  bridge_stages: [0, 1, 2, 3]
+  material_tokens: 8
+  semantic_token_grid: 2
+  decoder_guidance: sgm
+
+training:
+  epochs: 500
+  batch_size: 4
+  optimizer: adamw
+  learning_rate: 0.00006
+  weight_decay: 0.01
+
+evaluation:
+  metrics: [jaccard, f1, mean_accuracy, overall_accuracy]

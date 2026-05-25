@@ -1,0 +1,6 @@
+inherits: ../pbrnet_hyko2.yaml
+experiment:
+  name: pbrnet_material_6
+model:
+  material_tokens: 6
+  semantic_token_grid: 2

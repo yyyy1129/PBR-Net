@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Experiments and large artifacts
+data/
+datasets/
+checkpoints/
+weights/
+outputs/
+runs/
+work_dirs/
+logs/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# System / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local secrets
+*.env
+*.key
+*.pem
